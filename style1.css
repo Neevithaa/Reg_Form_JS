@@ -1,0 +1,80 @@
+* {
+  margin: 0px;
+  padding: 0px;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+}
+.container {
+  padding-left: 15px;
+  padding-right: 15px;
+}
+.contact-form {
+  background-color: #ebeec4;
+  color: black;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  width: 60vw;
+  margin: auto;
+  padding: 5vw;
+  padding-right: 10vw;
+  margin-top: 10px;
+}
+
+.contact-form h2 {
+  margin-bottom: 1vw;
+}
+
+.contact-form label {
+  display: block;
+  margin-bottom: 1vw;
+}
+
+.contact-form input[type="text"],
+.contact-form input[type="password"] {
+  width: 100%;
+  padding: 2vw;
+  border: 1px solid #dddddd;
+  border-radius: 4px;
+  margin-bottom: 1vw;
+  font-size: 1vw;
+}
+ .submit-btn {
+        background-color: #ccc;
+        color: #666;
+        padding: 10px 18px;
+        border: none;
+        border-radius: 6px;
+        font-size: 16px;
+        cursor: not-allowed;
+        transition: 0.3s ease;
+    }
+
+    .submit-btn:enabled {
+        background-color: #4CAF50;
+        color: white;
+        cursor: pointer;
+    }
+
+    .submit-btn:enabled:hover {
+        background-color: #45a049;
+    }
+    .error {
+            color: red;
+            font-size: 0.9rem;
+        }
+
+ /* .contact-form input[type="submit"] {
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+  padding: 10px 20px;
+  cursor: pointer;
+  font-size: 16px;
+  background-color: #0056b3;
+} 
+
+ .contact-form input[type="submit"]:hover {
+  background-color: #0056b3;
+}  */
